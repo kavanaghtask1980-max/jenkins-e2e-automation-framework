@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="SmokeSuite">
+    <test name="Smoke - API and Dashboard Readiness">
+        <classes>
+            <class name="tests.smoke.JenkinsSmokeTests" />
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="3-Browser Concurrent Docker Grid Suite" parallel="tests" thread-count="3" verbose="1">
+
+    <test name="1. Chrome Concurrent Grid">
+        <parameter name="browser" value="Chrome" />
+        <classes>
+            <class name="tests.smoke.JenkinsSmokeTests" />
+            <class name="tests.sanity.JenkinsSanityTests" />
+            <class name="tests.sanity.AccessibilityComplianceTests" />
+            <class name="tests.negative.NegativeValidationTests">
+                <methods>
+                    <include name="verifyStratifiedNegativeSample" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="2. Edge Concurrent Grid">
+        <parameter name="browser" value="Edge" />
+        <classes>
+            <class name="tests.smoke.JenkinsSmokeTests" />
+            <class name="tests.sanity.JenkinsSanityTests" />
+            <class name="tests.sanity.AccessibilityComplianceTests" />
+            <class name="tests.negative.NegativeValidationTests">
+                <methods>
+                    <include name="verifyStratifiedNegativeSample" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="3. Firefox Concurrent Grid">
+        <parameter name="browser" value="Firefox" />
+        <classes>
+            <class name="tests.smoke.JenkinsSmokeTests" />
+            <class name="tests.sanity.JenkinsSanityTests" />
+            <class name="tests.sanity.AccessibilityComplianceTests" />
+            <class name="tests.negative.NegativeValidationTests">
+                <methods>
+                    <include name="verifyStratifiedNegativeSample" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

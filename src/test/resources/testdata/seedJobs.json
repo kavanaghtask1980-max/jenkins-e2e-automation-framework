@@ -1,0 +1,17 @@
+[
+  {
+    "runMode": "Y",
+    "jobName": "auth-service-pr-validation",
+    "description": "Pull request build and unit test validation pipeline"
+  },
+  {
+    "runMode": "Y",
+    "jobName": "payments-api-nightly-build",
+    "description": "Nightly integration build and artifact packaging job"
+  },
+  {
+    "runMode": "Y",
+    "jobName": "release-deploy-staging",
+    "description": "Staging environment deployment and release verification job"
+  }
+]
