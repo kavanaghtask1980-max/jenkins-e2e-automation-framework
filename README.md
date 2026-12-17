@@ -4,7 +4,7 @@
 
 A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework engineered around **Page Object Model (POM)**, **hybrid REST API + UI state isolation**, **OWASP security probes**, **Deque Axe-Core WCAG 2.1 AA accessibility gating**, and **parameterized Docker Selenium Grid CI/CD** with MP4 video recording.
 
- ---
+---
 
 ## Core Architectural Highlights
 
