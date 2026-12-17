@@ -1,6 +1,6 @@
 # Enterprise Jenkins E2E, Security & WCAG 2.1 AA Test Automation Framework
 
-![Java CI](https://github.com)
+[![Java CI](https://github.com/kavanaghtask1980-max/jenkins-e2e-automation-framework/actions/workflows/e2e-pipeline.yml/badge.svg)](https://github.com/kavanaghtask1980-max/jenkins-e2e-automation-framework/actions/workflows/e2e-pipeline.yml)
 
 A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework engineered around **Page Object Model (POM)**, **hybrid REST API + UI state isolation**, **OWASP security probes**, **Deque Axe-Core WCAG 2.1 AA accessibility gating**, and **parameterized Docker Selenium Grid CI/CD** with MP4 video recording.
 
