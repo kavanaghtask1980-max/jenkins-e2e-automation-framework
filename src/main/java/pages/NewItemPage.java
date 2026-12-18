@@ -77,7 +77,7 @@ public class NewItemPage extends BasePage {
     }
 
     public String enterNameSelectFreestyleAndGetError(String jobName) {
-        enterNameAndSelectFreestyle(jobName);
+        enterNameViaJsAndSelectFreestyle(jobName);
         return getValidationError();
     }
 
