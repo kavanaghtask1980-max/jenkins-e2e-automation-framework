@@ -259,6 +259,20 @@ jobs:
       - name: Finalize 3-Browser MP4 Video Recordings
         if: always()
         run: |
+          docker compose --profile record stop chrome-video edge-video firefox-video || true
+          sleep 3
+          docker rm -f "${SUT_HOST}" || true
+          docker compose --profile record down || true
+
+      - name: Upload Cross-Browser Grid Reports & MP4 Videos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: parallel-browser-grid-reports
+          path: |
+            reports/
+            videos/
+          if-no-files-found: ignore
 
   publish-live-reports:
     needs: [full-e2e-pyramid, parallel-browser-grid]
