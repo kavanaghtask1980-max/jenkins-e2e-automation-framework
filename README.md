@@ -4,6 +4,10 @@
 
 A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework engineered around **Page Object Model (POM)**, **hybrid REST API + UI state isolation**, **OWASP security probes**, **Deque Axe-Core WCAG 2.1 AA accessibility gating**, and **parameterized Docker Selenium Grid CI/CD** with MP4 video recording.
 
+
+## Live Hosted CI Reports (Auto-Published via GitHub Pages)
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+
 ---
 
 ## Core Architectural Highlights
@@ -17,6 +21,10 @@ A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework eng
   * **Job 1 (`full-e2e-pyramid`):** Boots an ephemeral Docker Jenkins SUT with dynamically minted, log-masked API tokens (`::add-mask::`), supports on-demand **Suite, Browser, Mobile Device, and Strict A11y** dropdowns, and runs the full 57-test sequential pyramid (`Smoke` -> `Sanity` -> `Regression`).
   * **Job 2 (`parallel-browser-grid`):** Runs Smoke, Sanity, Accessibility, and stratified negative/UTF-8 sampling simultaneously across **Chrome, Edge, and Firefox** with `.mp4` video capture and ExtentReports artifacts.
 
+
+## Live Hosted CI Reports (Auto-Published via GitHub Pages)
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+
 ---
 
 ## Test Pyramid & Coverage Breakdown (57 Tests)
@@ -29,6 +37,10 @@ A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework eng
 | **Regression** | `mvn test -Pregression` | Freestyle/Pipeline/Folder lifecycle, Copy-From cloning, Parameterized & Cron jobs, Disable/Enable toggles, live Build Console verification, and API-vs-UI concurrency fault tolerance |
 | **WCAG 2.1 AA Audit** | `mvn test -Pa11y` | Dedicated 10-screen accessibility compliance audit generating `reports/a11y-compliance/Index.html` |
 | **3-Browser Grid** | `mvn test -Pparallel-grid -Dgrid_run=Y` | Concurrent Chrome, Edge, and Firefox execution with stratified random sampling |
+
+
+## Live Hosted CI Reports (Auto-Published via GitHub Pages)
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
 
 ---
 
