@@ -1,0 +1,2436 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Jenkins Automation Suite Report</title>
+        <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+        <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+	    <link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7e408aed24af91e1ad76f49a74ecfa0ef1d97cfb/spark/css/spark-style.css" rel="stylesheet" />
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<style type="text/css">
+
+</style></head>    <script src="https://cdn.rawgit.com/extent-framework/extent-github-cdn/7cc78ce/spark/js/jsontree.js"></script>
+<body class="spa -report standard">
+    <div class="app header-dark side-nav-folded">
+        <div class="layout">
+<div class="header navbar">
+    <div class="header-container">
+        <div class="nav-logo">
+          <a href="index.html">
+            <div class="logo logo-dark" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+            <div class="logo logo-white" style="background-image: url('https://cdn.rawgit.com/extent-framework/extent-github-cdn/d74480e/commons/img/logo.png')"></div>
+          </a>
+        </div>
+        <ul class="nav-left">
+          <li>
+            <a class="sidenav-fold-toggler" href="javascript:void(0);">
+              <i class="fa fa-bars"></i>
+            </a>
+            <a class="sidenav-expand-toggler" href="javascript:void(0);">
+              <i class="fa fa-bars"></i>
+            </a>
+          </li>
+          <li class="search-box">
+            <a class="search-toggle" href="javascript:void(0);">
+              <i class="search-icon fa fa-search"></i>
+              <i class="search-icon-close fa fa-close"></i>
+            </a>
+          </li>
+          <li class="search-input">
+            <input id="search-tests" class="form-control" type="text" placeholder="Type to search...">
+          </li>
+        </ul>
+        <ul class="nav-right">
+          <li class="m-r-10">
+            <a href="#">
+              <span class="badge badge-primary">Jenkins Automation Suite</span>
+            </a>
+          </li>
+            <li class="m-r-10">
+                <a href="#">
+                    <span class="badge badge-primary">Dec 18, 2026 01:01:06 PM</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div><div class="side-nav side-nav-folded">
+  <div class="side-nav-inner">
+    <ul class="side-nav-menu scrollable">
+      <li class="nav-item dropdown" onclick="toggleView('test-view')">
+        <a id="nav-test" class="dropdown-toggle" href="index.html">
+          <span class="icon-holder">
+            <i class="fa fa-align-left"></i>
+          </span>
+          <span class="title">Tests</span>
+        </a>
+      </li>
+            <li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+        <a id="nav-dashboard" class="dropdown-toggle" href="dashboard.html">
+          <span class="icon-holder">
+            <i class="fa fa-bar-chart"></i>
+          </span>
+          <span class="title">Dashboard</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>            <div class="page-container">
+                <div class="main-content">
+<div class="test-wrapper row test-view">
+	<div class="test-list">
+		<div class="test-list-tools">
+			<ul class="tools pull-left">
+				<li>
+					<a href="">
+					<span class="font-size-14">Tests</span>
+					</a>
+				</li>
+			</ul>
+			<ul class="tools text-right">
+				<li class="user-profile dropdown dropdown-animated scale-left">
+					<a href="#" class="dropdown-toggle" data-toggle="dropdown">
+					<i class="fa fa-exclamation-circle"></i>
+					</a>
+					<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+						<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success pull-right"></span></a>
+						
+						
+						
+						<a class="dropdown-item" status="warning" href="#"><span>Warning</span><span class="status warning pull-right"></span></a>
+						
+						<div class="dropdown-divider"></div>
+						<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+					</ul>
+				</li>
+			</ul>
+		</div>
+		<div class="test-list-wrapper scrollable">
+			<ul class="test-list-item">
+				<li class="test-item"  status="pass" test-id="1"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Smoke - API and Dashboard Readiness [Chrome]</p>
+							<p class="duration text-sm">0h 0m 3s+883ms</p>
+							<span class="datetime">13:01:07 PM</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Smoke - API and Dashboard Readiness [Chrome]</h5>
+									<span class='badge badge-success'>12.18.2026 13:01:07</span>
+									<span class='badge badge-danger'>12.18.2026 13:01:10</span>
+									<span class='badge badge-default'>0h 0m 3s+883ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:07 PM</td>
+				<td>
+						Opening browser [Chrome] | Headless=N | Grid=Y
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						verifyApiReadinessAndAuthentication - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						[Verify] Checking page title contains 'Dashboard' (Actual: 'Dashboard - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						[Verify] Checking navigation link is visible: New Item
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						[Verify] Checking navigation link is visible: Manage Jenkins
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						verifyDashboardAndPrimaryNavigation - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:10 PM</td>
+				<td>
+						Test session closed
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="warning" test-id="2"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar warning-bg">
+						<i class="fa fa-warning text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Sanity - Search, Admin, Accessibility, API Contract and Validation [Chrome]</p>
+							<p class="duration text-sm">0h 1m 4s+490ms</p>
+							<span class="datetime">13:01:11 PM</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-warning">Sanity - Search, Admin, Accessibility, API Contract and Validation [Chrome]</h5>
+									<span class='badge badge-success'>12.18.2026 13:01:11</span>
+									<span class='badge badge-danger'>12.18.2026 13:02:15</span>
+									<span class='badge badge-default'>0h 1m 4s+490ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:11 PM</td>
+				<td>
+						Opening browser [Chrome] | Headless=N | Grid=Y
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:12 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:12 PM</td>
+				<td>
+						[API] Creating Freestyle job: sanity-search-chrome-1797598872663
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:14 PM</td>
+				<td>
+						[Verify] Checking page title contains 'sanity-search-chrome-1797598872663' (Actual: 'sanity-search-chrome-1797598872663 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:14 PM</td>
+				<td>
+						[API] Deleting job: sanity-search-chrome-1797598872663
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:15 PM</td>
+				<td>
+						verifyGlobalSearchFindsDynamicJob - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:15 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:15 PM</td>
+				<td>
+						[Verify] Checking page title contains 'Manage Jenkins' (Actual: 'Manage Jenkins - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:17 PM</td>
+				<td>
+						[Verify] Checking page title contains 'System' (Actual: 'System - Manage Jenkins - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:17 PM</td>
+				<td>
+						[Verify] Checking page title contains 'Tools' (Actual: 'Tools - Manage Jenkins - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:18 PM</td>
+				<td>
+						[Verify] Checking page title contains 'Nodes' (Actual: 'Nodes - Manage Jenkins - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:18 PM</td>
+				<td>
+						[Verify] Checking page title contains 'System Information' (Actual: 'System Information - Manage Jenkins - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:18 PM</td>
+				<td>
+						verifyManageJenkinsAdminSections - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:18 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:19 PM</td>
+				<td>
+						[Verify] Checking page title contains 'People' (Actual: 'People - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:19 PM</td>
+				<td>
+						[Verify] Checking page title contains 'Security' (Actual: 'Security - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:19 PM</td>
+				<td>
+						verifyPeopleAndUserProfilePages - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:19 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:20 PM</td>
+				<td>
+						verifyDashboardExecutorAndQueueWidgets - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:20 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:21 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [Authenticated Dashboard] (strict=false) -&gt; Findings: 0 | Total advisories: 0
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:21 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [Authenticated Dashboard] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:21 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [Authenticated Dashboard] -&gt; HorizontalOverflow=false
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:21 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:21 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:22 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [New Item Creation Form] (strict=false) -&gt; Findings: 1 | Total advisories: 1
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:22 PM</td>
+				<td>
+						WCAG [SERIOUS] color-contrast: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds (4 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:22 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [New Item Creation Form] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:22 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [New Item Creation Form] -&gt; HorizontalOverflow=false
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:22 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:22 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:23 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [Manage Jenkins Admin Hub] (strict=false) -&gt; Findings: 1 | Total advisories: 1
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:23 PM</td>
+				<td>
+						WCAG [SERIOUS] color-contrast: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds (29 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:23 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [Manage Jenkins Admin Hub] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:23 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [Manage Jenkins Admin Hub] -&gt; HorizontalOverflow=false
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:23 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:23 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [System Configuration Screen] (strict=false) -&gt; Findings: 3 | Total advisories: 3
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						WCAG [SERIOUS] color-contrast: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds (10 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						WCAG [CRITICAL] label: Ensure every form element has a label (26 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						WCAG [CRITICAL] select-name: Ensure select element has an accessible name (2 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [System Configuration Screen] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [System Configuration Screen] -&gt; HorizontalOverflow=false
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:24 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [Tools Configuration Screen] (strict=false) -&gt; Findings: 3 | Total advisories: 3
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						WCAG [SERIOUS] color-contrast: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds (1 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						WCAG [CRITICAL] label: Ensure every form element has a label (3 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						WCAG [CRITICAL] select-name: Ensure select element has an accessible name (2 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [Tools Configuration Screen] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [Tools Configuration Screen] -&gt; HorizontalOverflow=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						WCAG 1.4.10 Reflow advisory on [Tools Configuration Screen]: horizontal scrolling detected at 200% zoom.
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:25 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:26 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [Nodes &amp; Executors Screen] (strict=false) -&gt; Findings: 1 | Total advisories: 1
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:26 PM</td>
+				<td>
+						WCAG [SERIOUS] color-contrast: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds (1 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:26 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [Nodes &amp; Executors Screen] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:26 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [Nodes &amp; Executors Screen] -&gt; HorizontalOverflow=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:26 PM</td>
+				<td>
+						WCAG 1.4.10 Reflow advisory on [Nodes & Executors Screen]: horizontal scrolling detected at 200% zoom.
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:26 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:26 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:27 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [People Directory] (strict=false) -&gt; Findings: 0 | Total advisories: 0
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:27 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [People Directory] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:27 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [People Directory] -&gt; HorizontalOverflow=false
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:27 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:27 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [User Security &amp; API Tokens] (strict=false) -&gt; Findings: 2 | Total advisories: 2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						WCAG [SERIOUS] color-contrast: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds (2 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						WCAG [CRITICAL] label: Ensure every form element has a label (2 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [User Security &amp; API Tokens] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						[A11y] WCAG 1.4.10 Reflow Check (200% Zoom / 640px) [User Security &amp; API Tokens] -&gt; HorizontalOverflow=false
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						verifyCoreScreenWcagCompliance - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:28 PM</td>
+				<td>
+						[A11y] Keyboard Tab Navigation [Jenkins Authenticated Dashboard] -&gt; Focused element: &lt;a&gt;
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:29 PM</td>
+				<td>
+						[A11y] Form Input Label [Jenkins New Item Creation Form -&gt; #name] -&gt; AccessibleLabel=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:29 PM</td>
+				<td>
+						verifyKeyboardAndFormInputAccessibility - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:29 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:29 PM</td>
+				<td>
+						[API] Creating Freestyle job: a11y-project-chrome-1797598889124
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:31 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [Jenkins Project Status Page] (strict=false) -&gt; Findings: 0 | Total advisories: 0
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:31 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [Jenkins Project Status Page] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						[A11y] WCAG 2.1 AA Audit [Jenkins Project Configure Page] (strict=false) -&gt; Findings: 2 | Total advisories: 2
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						WCAG [SERIOUS] color-contrast: Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds (6 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-warning text-warning"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						WCAG [CRITICAL] label: Ensure every form element has a label (10 elements)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						[A11y] Semantic Landmarks [Jenkins Project Configure Page] -&gt; Header/Nav=true, Main=true
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						[API] Deleting job: a11y-project-chrome-1797598889124
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						verifyProjectJobViewsAccessibility - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						verifyApiSchemaContractAndNotFoundStatus - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						verifyUnauthenticatedPostIsRejected - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						verifyUnauthenticatedGetIsRejected - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						verifyInvalidTokenIsRejectedWithUnauthorized - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						verifyXxeExternalEntityDoesNotLeakFiles - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						verifyMalformedXmlPayloadIsRejectedCleanly - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:32 PM</td>
+				<td>
+						[Negative] Boundary dataset [Empty string boundary (0 characters)] =&gt; ''
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:33 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:33 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:33 PM</td>
+				<td>
+						[Negative] Boundary dataset [Whitespace-only boundary (3 spaces)] =&gt; '   '
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:34 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:34 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:34 PM</td>
+				<td>
+						[Negative] State transition dataset [Valid name without selecting project type] =&gt; 'valid-state-check-job'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:35 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:35 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:35 PM</td>
+				<td>
+						[Negative] Security/character dataset [Forward slash path separator] =&gt; 'bad/slash-job'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:36 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:36 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:36 PM</td>
+				<td>
+						[Negative] Security/character dataset [Backslash Windows path separator] =&gt; 'bad\backslash-job'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:37 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:37 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:37 PM</td>
+				<td>
+						[Negative] Security/character dataset [Path traversal directory escape] =&gt; '../../etc/passwd'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:37 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:37 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:37 PM</td>
+				<td>
+						[Negative] Security/character dataset [Wildcard asterisk character] =&gt; 'bad*wildcard-job'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:38 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:38 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:38 PM</td>
+				<td>
+						[Negative] Security/character dataset [Query string question mark] =&gt; 'bad?query-job'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:39 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:39 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:39 PM</td>
+				<td>
+						[Negative] Security/character dataset [Pipe shell redirection operator] =&gt; 'bad|pipe-job'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:40 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:40 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:40 PM</td>
+				<td>
+						[Negative] Security/character dataset [XSS Vector 1: Script tag injection] =&gt; '&lt;script&gt;alert(1)&lt;/script&gt;'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:41 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:41 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:41 PM</td>
+				<td>
+						[Negative] Security/character dataset [XSS Vector 2: HTML img onerror event handler] =&gt; '&lt;img src=x onerror=alert(1)&gt;'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:42 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:42 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:42 PM</td>
+				<td>
+						[Negative] Security/character dataset [XSS Vector 3: SVG onload event handler] =&gt; '&lt;svg onload=alert(1)&gt;'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:43 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:43 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:43 PM</td>
+				<td>
+						[Negative] Security/character dataset [XSS Vector 4: javascript: URI protocol injection] =&gt; 'javascript:alert(document.domain)'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:44 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:44 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:44 PM</td>
+				<td>
+						[API] Creating Freestyle job: duplicate-conflict-probe-chrome-1797598904560
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:44 PM</td>
+				<td>
+						[Negative] Duplicate job conflict dataset [Duplicate existing job conflict] =&gt; 'duplicate-conflict-probe-chrome-1797598904560'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:45 PM</td>
+				<td>
+						[API] Deleting job: duplicate-conflict-probe-chrome-1797598904560
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:45 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:45 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:45 PM</td>
+				<td>
+						[Negative] UTF-8 round-trip [SQL Injection Probe: tautology payload safely neutralized] =&gt; 'sql-probe-' OR '1'='1-chrome'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:47 PM</td>
+				<td>
+						[Verify] Checking page title contains 'sql-probe-' OR '1'='1-chrome' (Actual: 'sql-probe-' OR '1'='1-chrome - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:47 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: sql-probe-' OR '1'='1-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:49 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: sql-probe-' OR '1'='1-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:49 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:49 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:49 PM</td>
+				<td>
+						[Negative] UTF-8 round-trip [4-byte UTF-8 Emoji surrogate pairs (Rocket &amp; Fire)] =&gt; 'deploy-rocket-🚀🔥-chrome'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:51 PM</td>
+				<td>
+						[Verify] Checking page title contains 'deploy-rocket-🚀🔥-chrome' (Actual: 'deploy-rocket-🚀🔥-chrome - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:51 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: deploy-rocket-🚀🔥-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:54 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: deploy-rocket-🚀🔥-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:54 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:54 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:54 PM</td>
+				<td>
+						[Negative] UTF-8 round-trip [European Latin diacritics (French/German/Spanish)] =&gt; 'freestyle-café-münchen-español-chrome'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:55 PM</td>
+				<td>
+						[Verify] Checking page title contains 'freestyle-café-münchen-español-chrome' (Actual: 'freestyle-café-münchen-español-chrome - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:55 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: freestyle-café-münchen-español-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:58 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: freestyle-café-münchen-español-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:01:58 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:58 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:01:58 PM</td>
+				<td>
+						[Negative] UTF-8 round-trip [Japanese Katakana &amp; Kanji multi-byte UTF-8] =&gt; 'テストジョブ-自動ビルド-chrome'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:00 PM</td>
+				<td>
+						[Verify] Checking page title contains 'テストジョブ-自動ビルド-chrome' (Actual: 'テストジョブ-自動ビルド-chrome - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:00 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: テストジョブ-自動ビルド-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:02 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: テストジョブ-自動ビルド-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:02 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:02 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:02 PM</td>
+				<td>
+						[Negative] UTF-8 round-trip [Cyrillic script multi-byte UTF-8] =&gt; 'тестовая-сборка-проект-chrome'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:04 PM</td>
+				<td>
+						[Verify] Checking page title contains 'тестовая-сборка-проект-chrome' (Actual: 'тестовая-сборка-проект-chrome - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:04 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: тестовая-сборка-проект-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:07 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: тестовая-сборка-проект-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:07 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:07 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:07 PM</td>
+				<td>
+						[Negative] UTF-8 round-trip [Arabic Right-to-Left (RTL) multi-byte UTF-8] =&gt; 'مشروع-الاختبار-التلقائي-chrome'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:08 PM</td>
+				<td>
+						[Verify] Checking page title contains 'مشروع-الاختبار-التلقائي-chrome' (Actual: 'مشروع-الاختبار-التلقائي-chrome - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:08 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: مشروع-الاختبار-التلقائي-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:11 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: مشروع-الاختبار-التلقائي-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:11 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:11 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:11 PM</td>
+				<td>
+						[Negative] UTF-8 round-trip [Korean Hangul syllabic UTF-8] =&gt; '자동화-테스트-파이프라인-chrome'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:13 PM</td>
+				<td>
+						[Verify] Checking page title contains '자동화-테스트-파이프라인-chrome' (Actual: '자동화-테스트-파이프라인-chrome - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:13 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: 자동화-테스트-파이프라인-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:15 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: 자동화-테스트-파이프라인-chrome
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:15 PM</td>
+				<td>
+						verifyDataDrivenNegativeAndUtf8Matrix - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:15 PM</td>
+				<td>
+						Test session closed
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+				<li class="test-item"  status="pass" test-id="3"
+					author=""
+					tag=""
+					device="">
+					<div class="status-avatar pass-bg">
+						<i class="fa fa-check text-white"></i>
+					</div>
+					<div class="open-test">
+						<div class="test-detail">
+							<p class="name">Regression - Job Lifecycle, Item Types, Live Builds, CI Provisioning and Concurrency [Chrome]</p>
+							<p class="duration text-sm">0h 0m 43s+19ms</p>
+							<span class="datetime">13:02:15 PM</span>
+						</div>
+					</div>
+					<div class="test-contents d-none">
+						<div class="detail-head">
+							<div class="p-v-10 d-inline-block">
+								<div class="info">
+									<h5 class="test-status text-pass">Regression - Job Lifecycle, Item Types, Live Builds, CI Provisioning and Concurrency [Chrome]</h5>
+									<span class='badge badge-success'>12.18.2026 13:02:15</span>
+									<span class='badge badge-danger'>12.18.2026 13:02:58</span>
+									<span class='badge badge-default'>0h 0m 43s+19ms</span>
+								</div>
+								<div class="m-t-10 m-l-5">
+									
+								</div>
+							</div>
+						</div>
+<div class="detail-body mt-4">                                              
+<table class="table table-sm">
+	<thead><tr>
+		<th class="status-col">Status</th>
+		<th class="timestamp-col">Timestamp</th>
+		<th class="details-col">Details</th>
+	</tr></thead>
+	<tbody>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:15 PM</td>
+				<td>
+						Opening browser [Chrome] | Headless=N | Grid=Y
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:17 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:17 PM</td>
+				<td>
+						[Regression] Executing dataset [Standard Freestyle Build Job] -&gt; Job: auto-freestyle-smoke-1797598937085
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:18 PM</td>
+				<td>
+						[Verify] Checking page title contains 'auto-freestyle-smoke-1797598937085' (Actual: 'auto-freestyle-smoke-1797598937085 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:18 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: auto-freestyle-smoke-1797598937085
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:19 PM</td>
+				<td>
+						[Verify] Checking job is removed from Dashboard: auto-freestyle-smoke-1797598937085
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:19 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: auto-freestyle-smoke-1797598937085
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:19 PM</td>
+				<td>
+						verifyFreestyleJobLifecycle - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:19 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:19 PM</td>
+				<td>
+						[Regression] Executing dataset [Regression Pipeline Freestyle Job] -&gt; Job: auto-freestyle-reg-1797598939664
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:21 PM</td>
+				<td>
+						[Verify] Checking page title contains 'auto-freestyle-reg-1797598939664' (Actual: 'auto-freestyle-reg-1797598939664 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:21 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: auto-freestyle-reg-1797598939664
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:22 PM</td>
+				<td>
+						[Verify] Checking job is removed from Dashboard: auto-freestyle-reg-1797598939664
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:22 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: auto-freestyle-reg-1797598939664
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:22 PM</td>
+				<td>
+						verifyFreestyleJobLifecycle - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:22 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:22 PM</td>
+				<td>
+						[Regression] Executing dataset [Disabled Sample Job Row] -&gt; Job: auto-freestyle-skip-1797598942154
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:23 PM</td>
+				<td>
+						[Verify] Checking page title contains 'auto-freestyle-skip-1797598942154' (Actual: 'auto-freestyle-skip-1797598942154 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:23 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: auto-freestyle-skip-1797598942154
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:24 PM</td>
+				<td>
+						[Verify] Checking job is removed from Dashboard: auto-freestyle-skip-1797598942154
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:24 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: auto-freestyle-skip-1797598942154
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:24 PM</td>
+				<td>
+						verifyFreestyleJobLifecycle - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:24 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:24 PM</td>
+				<td>
+						[ItemTypes] Creating Pipeline project: e2e-pipeline-chrome-1797598944647
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:26 PM</td>
+				<td>
+						[Verify] Checking page title contains 'e2e-pipeline-chrome-1797598944647' (Actual: 'e2e-pipeline-chrome-1797598944647 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:26 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: e2e-pipeline-chrome-1797598944647
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:26 PM</td>
+				<td>
+						[API] Deleting job: e2e-pipeline-chrome-1797598944647
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:26 PM</td>
+				<td>
+						verifyPipelineProjectCreation - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:26 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:26 PM</td>
+				<td>
+						[ItemTypes] Creating Folder item: e2e-folder-chrome-1797598946527
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:28 PM</td>
+				<td>
+						[Verify] Checking page title contains 'e2e-folder-chrome-1797598946527' (Actual: 'All [e2e-folder-chrome-1797598946527] - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:28 PM</td>
+				<td>
+						[Verify] Checking job is listed on Dashboard: e2e-folder-chrome-1797598946527
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:28 PM</td>
+				<td>
+						[API] Deleting job: e2e-folder-chrome-1797598946527
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:28 PM</td>
+				<td>
+						verifyFolderCreation - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:28 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:30 PM</td>
+				<td>
+						[ItemTypes] Cloning 'e2e-source-chrome-1797598948503' into 'e2e-clone-chrome-1797598948503' via Copy From...
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:31 PM</td>
+				<td>
+						[Verify] Checking page title contains 'e2e-clone-chrome-1797598948503' (Actual: 'e2e-clone-chrome-1797598948503 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:31 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: e2e-clone-chrome-1797598948503
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:31 PM</td>
+				<td>
+						[API] Deleting job: e2e-source-chrome-1797598948503
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:31 PM</td>
+				<td>
+						[API] Deleting job: e2e-clone-chrome-1797598948503
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:31 PM</td>
+				<td>
+						verifyCopyFromExistingItem - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:31 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:31 PM</td>
+				<td>
+						[Build] Creating Freestyle job for live build execution: e2e-build-chrome-1797598951502
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:33 PM</td>
+				<td>
+						[Verify] Checking job is listed on Dashboard: e2e-build-chrome-1797598951502
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:33 PM</td>
+				<td>
+						[Build] Triggering Build Now from Dashboard for: e2e-build-chrome-1797598951502
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:35 PM</td>
+				<td>
+						[API] Deleting job: e2e-build-chrome-1797598951502
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:35 PM</td>
+				<td>
+						verifyBuildTriggerAndConsoleSuccess - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:35 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:35 PM</td>
+				<td>
+						[Regression] Executing dataset [Provision Primary CI Freestyle Build Job] -&gt; Provisioning CI job: Jenkins-CI-Automation-Runner-chrome-1797598955684
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:40 PM</td>
+				<td>
+						[Verify] Checking page title contains 'Jenkins-CI-Automation-Runner-chrome-1797598955684' (Actual: 'Jenkins-CI-Automation-Runner-chrome-1797598955684 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:40 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: Jenkins-CI-Automation-Runner-chrome-1797598955684
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:40 PM</td>
+				<td>
+						[API] Deleting job: Jenkins-CI-Automation-Runner-chrome-1797598955684
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:40 PM</td>
+				<td>
+						verifyFullCiBuildJobProvisioning - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:40 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:40 PM</td>
+				<td>
+						[E2E Variations] Creating parameterized job: e2e-param-job-chrome-1797598960458
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:43 PM</td>
+				<td>
+						[Verify] Checking page title contains 'e2e-param-job-chrome-1797598960458' (Actual: 'e2e-param-job-chrome-1797598960458 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:43 PM</td>
+				<td>
+						[API] Triggering parameterized build for job: e2e-param-job-chrome-1797598960458 (TARGET_ENV=staging)
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:49 PM</td>
+				<td>
+						[API] Deleting job: e2e-param-job-chrome-1797598960458
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:49 PM</td>
+				<td>
+						verifyParameterizedJobConfigurationAndExecution - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:49 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:49 PM</td>
+				<td>
+						[E2E Variations] Creating cron-scheduled job: e2e-cron-job-chrome-1797598969965
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:52 PM</td>
+				<td>
+						[Verify] Checking page title contains 'e2e-cron-job-chrome-1797598969965' (Actual: 'e2e-cron-job-chrome-1797598969965 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:52 PM</td>
+				<td>
+						[Verify] Checking via REST API that job exists: e2e-cron-job-chrome-1797598969965
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:52 PM</td>
+				<td>
+						[API] Deleting job: e2e-cron-job-chrome-1797598969965
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:52 PM</td>
+				<td>
+						verifyScheduledCronJobConfiguration - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:52 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:53 PM</td>
+				<td>
+						[Verify] Checking page title contains 'e2e-toggle-job-chrome-1797598972094' (Actual: 'e2e-toggle-job-chrome-1797598972094 - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:53 PM</td>
+				<td>
+						[E2E Variations] Disabling project: e2e-toggle-job-chrome-1797598972094
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:54 PM</td>
+				<td>
+						[E2E Variations] Re-enabling project: e2e-toggle-job-chrome-1797598972094
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[API] Deleting job: e2e-toggle-job-chrome-1797598972094
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						verifyProjectDisableAndEnableLifecycle - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[Concurrency] Creating target job via API: concurrent-edit-target
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[API] Creating Freestyle job: concurrent-edit-target
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[Concurrency] Opening configuration page in browser for: concurrent-edit-target
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[Verify] Checking page title contains 'concurrent-edit-target' (Actual: 'concurrent-edit-target Config - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[Concurrency] Deleting 'concurrent-edit-target' via API while browser form remains open...
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[API] Deleting job: concurrent-edit-target
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:56 PM</td>
+				<td>
+						[Concurrency] Submitting orphaned configuration form in browser -&gt; verifying 404 response...
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[Concurrency] Post-submit page title =&gt; 'Not Found - Jenkins'
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[Verify] Checking via REST API that job is absent: concurrent-edit-target
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						verifyConcurrentDeleteDuringConfigurationEdit - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[API] Creating Freestyle job: idempotency-check-job
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[API] Creating Freestyle job: idempotency-check-job
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[Idempotency] Duplicate request status =&gt; HTTP 400
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[API] Deleting job: idempotency-check-job
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						verifyDuplicateCreateRequestIdempotency - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						Starting test method
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[Session] Clearing active browser cookies to simulate session expiry...
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:57 PM</td>
+				<td>
+						[Verify] Checking page title contains 'Sign in' (Actual: 'Sign in - Jenkins')
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-check text-pass"></i></td>
+				<td>1:02:58 PM</td>
+				<td>
+						verifySessionCookieExpiryRedirectsToLogin - Test Passed
+				</td>
+			</tr>
+			<tr class="event-row">
+				<td><i class="fa fa-info text-info"></i></td>
+				<td>1:02:58 PM</td>
+				<td>
+						Test session closed
+				</td>
+			</tr>
+	</tbody>
+</table>
+</div>
+					</div>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div class="test-content scrollable">
+		<div class="test-content-tools">
+			<ul>
+				<li>
+					<a class="back-to-test" href="javascript:void(0)">
+					<i class="fa fa-arrow-left"></i>
+					</a>
+				</li>
+			</ul>
+		</div>
+		<div class="test-content-detail">
+			<div class="detail-body"></div>
+		</div>
+	</div>
+</div>                    <!-- dashboard -->
+<div class="container-fluid p-4 dashboard-view">
+	<div class="row">
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Tests</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='parent-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='66.667%'>
+						<b>2</b> tests passed
+						</small>
+					</div>
+					<div>
+						<small data-tooltip='0%'><b>0</b> tests failed, 
+						<b>0</b> skipped, <b data-tooltip='33.333%'>1</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-6">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Log events</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id='events-analysis' width='115' height='90'></canvas>
+					</div>
+				</div>
+				<div class="card-footer">
+					<div><small data-tooltip='20.285%'><b>57</b> events passed</small></div>
+					<div>
+						<small data-tooltip='0%'><b>0</b> events failed, 
+						<b data-tooltip='79.715%'>224</b> others
+						</small>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Tests</h6>
+							<h2 class="font-size-28 font-weight-light mt-3">3</h2>
+							<span class="text-semibold text-success font-size-15">
+							<i class="ti-arrow-up font-size-11"></i> 
+							<span>66.67%</span>
+							</span>
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-align-left font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Start</h6>
+							<h4 class="font-weight-light mt-4">Dec 18, 2026 01:01:06 PM</h4>
+							<span class="text-semibold text-success font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 text-success opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3">
+			<div class="card">
+				<div class="card-body box-height-150">
+					<div class="media justify-content-between">
+						<div class="card-header">
+							<h6 class="card-title">Duration</h6>
+							<h4 class="font-weight-light mt-4">0h 1m 51s+876ms</h4>
+							<span class="text-semibold font-size-15">
+						</div>
+						<div class="align-self-end">
+							<i class="fa fa-clock-o font-size-70 opacity-01"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-12">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Timeline</h6>
+				</div>
+				<div class="card-body">
+					<div class="">
+						<canvas id="timeline" height="120"></canvas>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-4">
+			<div class="card">
+				<div class="card-header">
+					<h6 class="card-title">Environment</h6>
+				</div>
+				<div class="table-overflow">
+					<table class="table table-sm">
+						<thead>
+							<tr class="bg-gray">
+								<th>Name</th>
+								<th>Value</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Report Suite</td>
+								<td>Jenkins Automation Suite</td>
+							</tr>
+							<tr>
+								<td>Active Environment</td>
+								<td>QA</td>
+							</tr>
+							<tr>
+								<td>Target URL</td>
+								<td>http://jenkins-sut:8080/</td>
+							</tr>
+							<tr>
+								<td>Grid Execution</td>
+								<td>Y</td>
+							</tr>
+							<tr>
+								<td>OS / Java</td>
+								<td>Linux / Java 21.0.13.1</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+	var statusGroup = {
+	    parentCount: 3,
+		passParent: 2,
+		failParent: 0,
+		fatalParent: 0,
+		errorParent: 0,
+		warningParent: 1,
+		skipParent: 0,
+		exceptionsParent: 1,
+		childCount: 0,
+		passChild: 0,
+		failChild: 0,
+		fatalChild: 0,
+		errorChild: 0,
+		warningChild: 0,
+		skipChild: 0,
+		infoChild: 0,
+		debugChild: 0,
+		exceptionsChild: 0,
+		grandChildCount: 0,
+		passGrandChild: 0,
+		failGrandChild: 0,
+		fatalGrandChild: 0,
+		errorGrandChild: 0,
+		warningGrandChild: 0,
+		skipGrandChild: 0,
+		infoGrandChild: 0,
+		debugGrandChild: 0,
+		exceptionsGrandChild: 0,
+		eventsCount: 281,
+		passEvents: 57,
+		failEvents: 0,
+		fatalEvents: 0,
+		errorEvents: 0,
+		warningEvents: 15,
+		skipEvents: 0,
+		infoEvents: 209,
+		debugEvents: 0,
+		exceptionsEvents: 0
+	};
+</script>
+<script>
+	var timeline = {
+	        "Smoke - API and Dashboard Readiness [Chrome]":3.883,"Sanity - Search, Admin, Accessibility, API Contract and Validation [Chrome]":64.49,"Regression - Job Lifecycle, Item Types, Live Builds, CI Provisioning and Concurrency [Chrome]":43.019
+	};
+</script>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ac7abbc71b4bb073da00153a5a3fdbcfe0c95e2a/spark/js/spark-script.js"></script>
+<script type="text/javascript">
+
+
+</script></body>
+</html>
