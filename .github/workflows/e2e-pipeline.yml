@@ -206,7 +206,7 @@ jobs:
           SEL_GID=$(docker run --rm --entrypoint id "selenium/video:${VIDEO_NODE_TAG}" -g)
           sudo chown -R "${SEL_UID}:${SEL_GID}" videos
           sudo chmod 755 videos
-          docker compose up -d --wait selenium-hub chrome-node edge-node firefox-node
+          docker compose --profile record up -d --wait selenium-hub chrome-node edge-node firefox-node chrome-video edge-video firefox-video
 
       - name: Boot Ephemeral Jenkins SUT
         run: |
