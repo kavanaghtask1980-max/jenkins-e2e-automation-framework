@@ -286,7 +286,7 @@ jobs:
             <ul>
           EOF
 
-          find public -name "Index.html" | sort | while read -r rpt; do
+          find public -path "*/reports/*.html" | sort | while read -r rpt; do
             REL=${rpt#public/}
             LABEL=$(echo "$REL" | cut -d'/' -f1)
             echo "<li><a href=\"$REL\">ExtentReport: $LABEL ($REL)</a></li>" >> public/index.html
