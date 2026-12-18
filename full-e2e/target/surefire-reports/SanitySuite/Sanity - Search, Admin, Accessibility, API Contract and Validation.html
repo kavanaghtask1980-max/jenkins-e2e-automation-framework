@@ -1,0 +1,284 @@
+<html>
+<head>
+<title>TestNG:  Sanity - Search, Admin, Accessibility, API Contract and Validation</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Sanity - Search, Admin, Accessibility, API Contract and Validation</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>41/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Dec 18 12:39:29 UTC 2026</td>
+</tr>
+<tr><td>Total time:</td><td>67 seconds (67894 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.api.JenkinsApiContractTests.verifyApiSchemaContractAndNotFoundStatus()'><b>verifyApiSchemaContractAndNotFoundStatus</b><br>Test class: tests.api.JenkinsApiContractTests<br>Test method: Verify REST API /api/json schema contract and non-existent job 404 handling</td>
+<td></td>
+<td>0</td>
+<td>tests.api.JenkinsApiContractTests@6293abcc</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: Authenticated Dashboard, </td>
+<td></td>
+<td>1</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: New Item Creation Form, view/all/newJob</td>
+<td></td>
+<td>1</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: Manage Jenkins Admin Hub, manage</td>
+<td></td>
+<td>1</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: System Configuration Screen, manage/configure</td>
+<td></td>
+<td>1</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: Tools Configuration Screen, manage/configureTools</td>
+<td></td>
+<td>1</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: Nodes & Executors Screen, manage/computer/</td>
+<td></td>
+<td>0</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: People Directory, asynchPeople/</td>
+<td></td>
+<td>0</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyCoreScreenWcagCompliance()'><b>verifyCoreScreenWcagCompliance</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit<br>Parameters: User Security & API Tokens, user/ci-admin/security/</td>
+<td></td>
+<td>0</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.sanity.AdminAndUserManagementTests.verifyDashboardExecutorAndQueueWidgets()'><b>verifyDashboardExecutorAndQueueWidgets</b><br>Test class: tests.sanity.AdminAndUserManagementTests<br>Test method: [JEN-ADM-003] Verify Dashboard Build Queue and Executor status panels are rendered</td>
+<td></td>
+<td>0</td>
+<td>tests.sanity.AdminAndUserManagementTests@6a01e23</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"","expectedError":"","label":"Empty string boundary (0 characters)","category":"BOUNDARY_DISABLED","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"   ","expectedError":"","label":"Whitespace-only boundary (3 spaces)","category":"BOUNDARY_DISABLED","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"valid-state-check-job","expectedError":"","label":"Valid name without selecting project type","category":"STATE_NO_TYPE","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"bad\/slash-job","expectedError":"is an unsafe character","label":"Forward slash path separator","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>1</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"bad\\backslash-job","expectedError":"is an unsafe character","label":"Backslash Windows path separator","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"..\/..\/etc\/passwd","expectedError":"is an unsafe character","label":"Path traversal directory escape","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"bad*wildcard-job","expectedError":"is an unsafe character","label":"Wildcard asterisk character","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"bad?query-job","expectedError":"is an unsafe character","label":"Query string question mark","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"bad|pipe-job","expectedError":"is an unsafe character","label":"Pipe shell redirection operator","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"<script>alert(1)<\/script>","expectedError":"is an unsafe character","label":"XSS Vector 1: Script tag injection","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"<img src=x onerror=alert(1)>","expectedError":"is an unsafe character","label":"XSS Vector 2: HTML img onerror event handler","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>1</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"<svg onload=alert(1)>","expectedError":"is an unsafe character","label":"XSS Vector 3: SVG onload event handler","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"javascript:alert(document.domain)","expectedError":"is an unsafe character","label":"XSS Vector 4: javascript: URI protocol injection","category":"INVALID_CHAR","runMode":"Y"}</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"duplicate-conflict-probe","expectedError":"already exists","label":"Duplicate existing job conflict","category":"DUPLICATE_JOB","runMode":"Y"}</td>
+<td></td>
+<td>1</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"sql-probe-' OR '1'='1","expectedError":"","label":"SQL Injection Probe: tautology payload safely neutralized","category":"UTF8_ROUNDTRIP","runMode":"Y"}</td>
+<td></td>
+<td>4</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"deploy-rocket-🚀🔥","expectedError":"","label":"4-byte UTF-8 Emoji surrogate pairs (Rocket & Fire)","category":"EMOJI_ROUNDTRIP","runMode":"Y"}</td>
+<td></td>
+<td>4</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"freestyle-café-münchen-español","expectedError":"","label":"European Latin diacritics (French\/German\/Spanish)","category":"UTF8_ROUNDTRIP","runMode":"Y"}</td>
+<td></td>
+<td>4</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"テストジョブ-自動ビルド","expectedError":"","label":"Japanese Katakana & Kanji multi-byte UTF-8","category":"UTF8_ROUNDTRIP","runMode":"Y"}</td>
+<td></td>
+<td>4</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"тестовая-сборка-проект","expectedError":"","label":"Cyrillic script multi-byte UTF-8","category":"UTF8_ROUNDTRIP","runMode":"Y"}</td>
+<td></td>
+<td>4</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"مشروع-الاختبار-التلقائي","expectedError":"","label":"Arabic Right-to-Left (RTL) multi-byte UTF-8","category":"UTF8_ROUNDTRIP","runMode":"Y"}</td>
+<td></td>
+<td>4</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.negative.NegativeValidationTests.verifyDataDrivenNegativeAndUtf8Matrix()'><b>verifyDataDrivenNegativeAndUtf8Matrix</b><br>Test class: tests.negative.NegativeValidationTests<br>Test method: [JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix<br>Parameters: {"jobName":"자동화-테스트-파이프라인","expectedError":"","label":"Korean Hangul syllabic UTF-8","category":"UTF8_ROUNDTRIP","runMode":"Y"}</td>
+<td></td>
+<td>4</td>
+<td>tests.negative.NegativeValidationTests@7fc2413d</td></tr>
+<tr>
+<td title='tests.sanity.JenkinsSanityTests.verifyGlobalSearchFindsDynamicJob()'><b>verifyGlobalSearchFindsDynamicJob</b><br>Test class: tests.sanity.JenkinsSanityTests<br>Test method: [JEN-SAN-001] Verify global search locates a dynamically created job and navigates to its project page</td>
+<td></td>
+<td>2</td>
+<td>tests.sanity.JenkinsSanityTests@13c10b87</td></tr>
+<tr>
+<td title='tests.security.SecurityAccessTests.verifyInvalidTokenIsRejectedWithUnauthorized()'><b>verifyInvalidTokenIsRejectedWithUnauthorized</b><br>Test class: tests.security.SecurityAccessTests<br>Test method: Verify invalid API credentials are rejected with HTTP 401 Unauthorized</td>
+<td></td>
+<td>0</td>
+<td>tests.security.SecurityAccessTests@7995092a</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyKeyboardAndFormInputAccessibility()'><b>verifyKeyboardAndFormInputAccessibility</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-002] Verify Dashboard keyboard Tab focus progression and New Item input label association</td>
+<td></td>
+<td>0</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.security.SecurityAccessTests.verifyMalformedXmlPayloadIsRejectedCleanly()'><b>verifyMalformedXmlPayloadIsRejectedCleanly</b><br>Test class: tests.security.SecurityAccessTests<br>Test method: Verify malformed XML configuration payloads are rejected without persisting a job</td>
+<td></td>
+<td>0</td>
+<td>tests.security.SecurityAccessTests@7995092a</td></tr>
+<tr>
+<td title='tests.sanity.AdminAndUserManagementTests.verifyManageJenkinsAdminSections()'><b>verifyManageJenkinsAdminSections</b><br>Test class: tests.sanity.AdminAndUserManagementTests<br>Test method: [JEN-ADM-001] Verify Manage Jenkins hub and core admin configuration screens load cleanly</td>
+<td></td>
+<td>3</td>
+<td>tests.sanity.AdminAndUserManagementTests@6a01e23</td></tr>
+<tr>
+<td title='tests.sanity.AdminAndUserManagementTests.verifyPeopleAndUserProfilePages()'><b>verifyPeopleAndUserProfilePages</b><br>Test class: tests.sanity.AdminAndUserManagementTests<br>Test method: [JEN-ADM-002] Verify People directory, User Profile, and Security pages for active admin</td>
+<td></td>
+<td>1</td>
+<td>tests.sanity.AdminAndUserManagementTests@6a01e23</td></tr>
+<tr>
+<td title='tests.sanity.AccessibilityComplianceTests.verifyProjectJobViewsAccessibility()'><b>verifyProjectJobViewsAccessibility</b><br>Test class: tests.sanity.AccessibilityComplianceTests<br>Test method: [JEN-A11Y-003] Verify Project Job Status & Configure views pass WCAG 2.1 AA audit</td>
+<td></td>
+<td>3</td>
+<td>tests.sanity.AccessibilityComplianceTests@5a955565</td></tr>
+<tr>
+<td title='tests.security.SecurityAccessTests.verifyUnauthenticatedGetIsRejected()'><b>verifyUnauthenticatedGetIsRejected</b><br>Test class: tests.security.SecurityAccessTests<br>Test method: Verify unauthenticated GET /me/api/json user endpoint is rejected with HTTP 403</td>
+<td></td>
+<td>0</td>
+<td>tests.security.SecurityAccessTests@7995092a</td></tr>
+<tr>
+<td title='tests.security.SecurityAccessTests.verifyUnauthenticatedPostIsRejected()'><b>verifyUnauthenticatedPostIsRejected</b><br>Test class: tests.security.SecurityAccessTests<br>Test method: Verify unauthenticated POST /createItem requests are rejected with HTTP 403</td>
+<td></td>
+<td>0</td>
+<td>tests.security.SecurityAccessTests@7995092a</td></tr>
+<tr>
+<td title='tests.security.SecurityAccessTests.verifyXxeExternalEntityDoesNotLeakFiles()'><b>verifyXxeExternalEntityDoesNotLeakFiles</b><br>Test class: tests.security.SecurityAccessTests<br>Test method: Verify XML external entity (XXE) DOCTYPE payloads are blocked or stripped safely</td>
+<td></td>
+<td>0</td>
+<td>tests.security.SecurityAccessTests@7995092a</td></tr>
+</table><p>
+</body>
+</html>
