@@ -6,11 +6,11 @@ A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework eng
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://kavanaghtask1980-max.github.io/jenkins-e2e-automation-framework/)**
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://kavanaghtask1980-max.github.io/jenkins-e2e-automation-framework/)**
 
 ---
 
@@ -27,11 +27,11 @@ A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework eng
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://kavanaghtask1980-max.github.io/jenkins-e2e-automation-framework/)**
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://kavanaghtask1980-max.github.io/jenkins-e2e-automation-framework/)**
 
 ---
 
@@ -48,11 +48,11 @@ A thread-safe **Java 21 + Selenium 4.35 + TestNG** test automation framework eng
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://kavanaghtask1980-max.github.io/jenkins-e2e-automation-framework/)**
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://github.io/jenkins-e2e-automation-framework/)**
+* **[Live Reports Portal (ExtentReports E2E + Cross-Browser Grid)](https://kavanaghtask1980-max.github.io/jenkins-e2e-automation-framework/)**
 
 ---
 
