@@ -266,53 +266,14 @@ jobs:
       - name: Download Full E2E Pyramid Reports
         uses: actions/download-artifact@v4
         with:
-          name: full-e2e-pyramid-reports
+          name: f
           path: public/full-e2e
         continue-on-error: true
 
       - name: Download Parallel Grid Reports
         uses: actions/download-artifact@v4
         with:
-          name: parallel-browser-grid-reports
-          path: public/grid
-        continue-on-error: true
-
-      - name: Build Live CI Reports Landing Portal
-        run: |
-          mkdir -p public
-          cat << 'EOF' > public/index.html
-          <!DOCTYPE html>
-          <html><head><title>Jenkins E2E, Grid, Security &amp; WCAG 2.1 AA Live Reports</title>
-          <style>body{font-family:sans-serif;background:#0d1117;color:#c9d1d9;padding:40px}a{color:#58a6ff;font-size:18px}li{margin:12px 0}</style></head>
-          <body><h1>Enterprise Jenkins E2E, Grid, Security &amp; Accessibility Reports</h1>
-          <ul>
-            <li><a href="full-e2e/reports/Index.html">Full E2E Pyramid Report (UI, API, OWASP Security &amp; WCAG 2.1 AA)</a></li>
-            <li><a href="grid/reports/Index.html">Cross-Browser Selenium Grid Report (Chrome, Edge &amp; Firefox)</a></li>
-          </ul></body></html>
-          EOF
-
-      - name: Deploy Live Reports to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./public
-
-  publish-live-reports:
-    needs: [full-e2e-pyramid, parallel-browser-grid]
-    if: always() && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    steps:
-      - name: Download Full E2E Pyramid Reports
-        uses: actions/download-artifact@v4
-        with:
-          name: full-e2e-pyramid-reports
-          path: public/full-e2e
-        continue-on-error: true
-
-      - name: Download Parallel Grid Reports
-        uses: actions/download-artifact@v4
-        with:
-          name: parallel-browser-grid-reports
+          name: selenium-grid-reports
           path: public/grid
         continue-on-error: true
 
