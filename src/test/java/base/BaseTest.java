@@ -71,12 +71,12 @@ public class BaseTest {
     }
 
     private String resolveTargetBrowser(String xmlBrowser) {
+        if (xmlBrowser != null && !xmlBrowser.isBlank()) {
+            return xmlBrowser.trim();
+        }
         String cliBrowser = System.getProperty("browser");
         if (cliBrowser != null && !cliBrowser.isBlank()) {
             return cliBrowser.trim();
-        }
-        if (xmlBrowser != null && !xmlBrowser.isBlank()) {
-            return xmlBrowser.trim();
         }
         String defaultBrowser = ConfigManager.getEnv("defaultBrowser");
         return (defaultBrowser != null && !defaultBrowser.isBlank()) ? defaultBrowser.trim() : "Chrome";
