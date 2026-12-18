@@ -317,7 +317,7 @@ jobs:
           find public -name "*.mp4" | sort | while read -r vid; do
             REL=${vid#public/}
             NAME=$(basename "$vid")
-            echo "<div class=\"card\"><strong>$NAME</strong><video controls preload=\"metadata\" src=\"$REL\"></video></div>" >> public/index.html
+            echo "<div class=\"card\"><strong>$NAME</strong><video controls preload=\"metadata\" src=\"$REL#t=15\"></video></div>" >> public/index.html
           done
 
           echo "</div></body></html>" >> public/index.html
