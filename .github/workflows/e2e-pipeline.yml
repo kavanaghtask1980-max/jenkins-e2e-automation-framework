@@ -263,31 +263,23 @@ jobs:
     if: always() && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - name: Download Full E2E Pyramid Reports
+      - name: Download All Workflow Artifacts
         uses: actions/download-artifact@v4
         with:
-          name: f
-          path: public/full-e2e
-        continue-on-error: true
-
-      - name: Download Parallel Grid Reports
-        uses: actions/download-artifact@v4
-        with:
-          name: selenium-grid-reports
-          path: public/grid
-        continue-on-error: true
+          path: public
 
       - name: Build Live CI Reports Landing Portal
         run: |
-          mkdir -p public
-          cat << 'EOF' > public/index.html
+          FULL_REPORT=$(find public -path "*full*Index.html" -o -path "*e2e*Index.html" | head -n 1 | sed 's|^public/||')
+          GRID_REPORT=$(find public -path "*grid*Index.html" -o -path "*parallel*Index.html" | head -n 1 | sed 's|^public/||')
+          cat << EOF > public/index.html
           <!DOCTYPE html>
           <html><head><title>Jenkins E2E, Grid, Security &amp; WCAG 2.1 AA Live Reports</title>
           <style>body{font-family:sans-serif;background:#0d1117;color:#c9d1d9;padding:40px}a{color:#58a6ff;font-size:18px}li{margin:12px 0}</style></head>
           <body><h1>Enterprise Jenkins E2E, Grid, Security &amp; Accessibility Reports</h1>
           <ul>
-            <li><a href="full-e2e/reports/Index.html">Full E2E Pyramid Report (UI, API, OWASP Security &amp; WCAG 2.1 AA)</a></li>
-            <li><a href="grid/reports/Index.html">Cross-Browser Selenium Grid Report (Chrome, Edge &amp; Firefox)</a></li>
+            <li><a href="$FULL_REPORT">Full E2E Pyramid Report (UI, API, OWASP Security &amp; WCAG 2.1 AA)</a></li>
+            <li><a href="$GRID_REPORT">Cross-Browser Selenium Grid Report (Chrome, Edge &amp; Firefox)</a></li>
           </ul></body></html>
           EOF
 
