@@ -2,7 +2,7 @@
 <testng-results ignored="17" total="74" passed="57" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-19T11:41:04 UTC" name="SanitySuite" finished-at="2026-12-19T11:42:20 UTC" duration-ms="75685">
+  <suite started-at="2026-12-30T15:01:21 UTC" name="SanitySuite" finished-at="2026-12-30T15:02:38 UTC" duration-ms="77015">
     <groups>
       <group name="security">
         <method signature="SecurityAccessTests.verifyInvalidTokenIsRejectedWithUnauthorized()[pri:3, instance:tests.security.SecurityAccessTests@7995092a]" name="verifyInvalidTokenIsRejectedWithUnauthorized" class="tests.security.SecurityAccessTests"/>
@@ -33,20 +33,9 @@
         <method signature="JenkinsApiContractTests.verifyApiSchemaContractAndNotFoundStatus()[pri:0, instance:tests.api.JenkinsApiContractTests@6293abcc]" name="verifyApiSchemaContractAndNotFoundStatus" class="tests.api.JenkinsApiContractTests"/>
       </group> <!-- api -->
     </groups>
-    <test started-at="2026-12-19T11:41:04 UTC" name="Sanity - Search, Admin, Accessibility, API Contract and Validation" finished-at="2026-12-19T11:42:20 UTC" duration-ms="75685">
+    <test started-at="2026-12-30T15:01:21 UTC" name="Sanity - Search, Admin, Accessibility, API Contract and Validation" finished-at="2026-12-30T15:02:38 UTC" duration-ms="77015">
       <class name="tests.negative.NegativeValidationTests">
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:32 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:32 UTC" duration-ms="1" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:32 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:33 UTC" duration-ms="1005" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:49 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:50 UTC" duration-ms="1044" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -57,18 +46,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:33 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:33 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:49 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:49 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:33 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:34 UTC" duration-ms="991" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:50 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:51 UTC" duration-ms="1027" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -79,7 +68,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:34 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:34 UTC" duration-ms="609" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:50 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:50 UTC" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:51 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:52 UTC" duration-ms="641" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -90,29 +90,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:34 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:34 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:51 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:51 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:34 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:34 UTC" duration-ms="1" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:34 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:36 UTC" duration-ms="1061" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:52 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:53 UTC" duration-ms="1093" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -123,18 +112,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:36 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:36 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:52 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:52 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:36 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:37 UTC" duration-ms="998" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:53 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:54 UTC" duration-ms="1050" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -145,18 +134,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:37 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:37 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:53 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:53 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:37 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:38 UTC" duration-ms="1070" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:54 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:54 UTC" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:54 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:55 UTC" duration-ms="1052" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -167,18 +167,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:38 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:38 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:55 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:55 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:38 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:39 UTC" duration-ms="1011" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:55 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:56 UTC" duration-ms="1070" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -189,7 +189,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:39 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:40 UTC" duration-ms="979" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:56 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:57 UTC" duration-ms="1031" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -200,29 +200,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:39 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:39 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:56 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:56 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:40 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:40 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:57 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:57 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:40 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:41 UTC" duration-ms="970" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:57 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:58 UTC" duration-ms="1016" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -233,18 +233,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:41 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:41 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:58 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:58 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:41 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:42 UTC" duration-ms="971" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:58 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:01:59 UTC" duration-ms="1059" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -255,18 +255,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:42 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:42 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:59 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:59 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:42 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:43 UTC" duration-ms="987" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:01:59 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:00 UTC" duration-ms="1078" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -277,7 +277,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:43 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:44 UTC" duration-ms="1124" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:00 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:01 UTC" duration-ms="1018" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -288,29 +288,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:43 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:43 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:00 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:00 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:44 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:44 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:01 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:01 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:44 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:45 UTC" duration-ms="969" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:01 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:02 UTC" duration-ms="1023" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -321,18 +321,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:45 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:45 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:02 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:02 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:45 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:46 UTC" duration-ms="1033" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:02 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:03 UTC" duration-ms="1046" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -343,18 +343,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:46 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:46 UTC" duration-ms="0" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:46 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:51 UTC" duration-ms="4871" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:03 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:08 UTC" duration-ms="5041" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -365,7 +354,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:51 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:41:55 UTC" duration-ms="4874" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:03 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:03 UTC" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:08 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:08 UTC" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:08 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:13 UTC" duration-ms="4824" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -376,18 +387,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:51 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:51 UTC" duration-ms="0" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:55 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:42:00 UTC" duration-ms="4819" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:13 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:18 UTC" duration-ms="4943" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -398,29 +398,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:41:55 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:55 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:13 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:13 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:00 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:00 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:18 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:18 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:00 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:42:05 UTC" duration-ms="4954" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:18 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:23 UTC" duration-ms="5230" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -431,18 +431,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:05 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:05 UTC" duration-ms="1" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:05 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:42:10 UTC" duration-ms="4939" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:23 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:28 UTC" duration-ms="4947" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -453,18 +442,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:10 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:10 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:23 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:23 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:10 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:42:15 UTC" duration-ms="4874" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:28 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:28 UTC" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:28 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:33 UTC" duration-ms="4825" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -475,18 +475,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:15 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:15 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:33 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:33 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-19T11:42:15 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-19T11:42:20 UTC" duration-ms="4676" status="PASS">
+        <test-method signature="verifyDataDrivenNegativeAndUtf8Matrix(org.json.simple.JSONObject)[pri:0, instance:tests.negative.NegativeValidationTests@7fc2413d]" started-at="2026-12-30T15:02:33 UTC" name="verifyDataDrivenNegativeAndUtf8Matrix" description="[JEN-NEG-001] Full data-driven negative validation, XSS/SQLi neutralization, emoji, and multi-byte UTF-8 matrix" data-provider="negativeValidationData" finished-at="2026-12-30T15:02:38 UTC" duration-ms="4900" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -499,7 +499,7 @@
         </test-method> <!-- verifyDataDrivenNegativeAndUtf8Matrix -->
       </class> <!-- tests.negative.NegativeValidationTests -->
       <class name="tests.sanity.AccessibilityComplianceTests">
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:16 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:18 UTC" duration-ms="1444" status="PASS">
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:33 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:34 UTC" duration-ms="1570" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -515,29 +515,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:16 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:16 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:33 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:33 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:18 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:18 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:34 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:34 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:18 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:19 UTC" duration-ms="1199" status="PASS">
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:34 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:36 UTC" duration-ms="1279" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -553,7 +553,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:19 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:20 UTC" duration-ms="1252" status="PASS">
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:36 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:37 UTC" duration-ms="1398" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -569,29 +569,29 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:19 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:19 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:36 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:36 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:20 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:20 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:37 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:37 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:20 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:22 UTC" duration-ms="1782" status="PASS">
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:37 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:39 UTC" duration-ms="1801" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -607,18 +607,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:22 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:22 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:39 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:39 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:22 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:23 UTC" duration-ms="1306" status="PASS">
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:39 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:40 UTC" duration-ms="1408" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -634,18 +634,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:23 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:23 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:40 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:40 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:23 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:24 UTC" duration-ms="1097" status="PASS">
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:40 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:41 UTC" duration-ms="1115" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -661,18 +661,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:24 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:24 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:41 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:41 UTC" duration-ms="3" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:24 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:25 UTC" duration-ms="973" status="PASS">
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:41 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:42 UTC" duration-ms="1003" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -688,7 +688,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:25 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-19T11:41:26 UTC" duration-ms="1113" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:42 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:42 UTC" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyCoreScreenWcagCompliance(java.lang.String, java.lang.String)[pri:1, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:42 UTC" name="verifyCoreScreenWcagCompliance" description="[JEN-A11Y-001] Full-site WCAG 2.1 AA, semantic landmark, and 200% zoom reflow audit" data-provider="wcagCoreScreens" finished-at="2026-12-30T15:01:43 UTC" duration-ms="1122" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -704,103 +715,92 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCoreScreenWcagCompliance -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:25 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:25 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:43 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:43 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:26 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:26 UTC" duration-ms="0" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyKeyboardAndFormInputAccessibility()[pri:2, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:26 UTC" name="verifyKeyboardAndFormInputAccessibility" description="[JEN-A11Y-002] Verify Dashboard keyboard Tab focus progression and New Item input label association" finished-at="2026-12-19T11:41:27 UTC" duration-ms="963" status="PASS">
+        <test-method signature="verifyKeyboardAndFormInputAccessibility()[pri:2, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:43 UTC" name="verifyKeyboardAndFormInputAccessibility" description="[JEN-A11Y-002] Verify Dashboard keyboard Tab focus progression and New Item input label association" finished-at="2026-12-30T15:01:44 UTC" duration-ms="1017" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyKeyboardAndFormInputAccessibility -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:27 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:27 UTC" duration-ms="1" status="PASS">
+        <test-method signature="verifyProjectJobViewsAccessibility()[pri:3, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:44 UTC" name="verifyProjectJobViewsAccessibility" description="[JEN-A11Y-003] Verify Project Job Status &amp; Configure views pass WCAG 2.1 AA audit" finished-at="2026-12-30T15:01:49 UTC" duration-ms="4258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProjectJobViewsAccessibility -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-30T15:01:44 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:44 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyProjectJobViewsAccessibility()[pri:3, instance:tests.sanity.AccessibilityComplianceTests@5a955565]" started-at="2026-12-19T11:41:27 UTC" name="verifyProjectJobViewsAccessibility" description="[JEN-A11Y-003] Verify Project Job Status &amp; Configure views pass WCAG 2.1 AA audit" finished-at="2026-12-19T11:41:32 UTC" duration-ms="4227" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyProjectJobViewsAccessibility -->
       </class> <!-- tests.sanity.AccessibilityComplianceTests -->
       <class name="tests.api.JenkinsApiContractTests">
-        <test-method signature="verifyApiSchemaContractAndNotFoundStatus()[pri:0, instance:tests.api.JenkinsApiContractTests@6293abcc]" started-at="2026-12-19T11:41:32 UTC" name="verifyApiSchemaContractAndNotFoundStatus" description="Verify REST API /api/json schema contract and non-existent job 404 handling" finished-at="2026-12-19T11:41:32 UTC" duration-ms="47" status="PASS">
+        <test-method signature="verifyApiSchemaContractAndNotFoundStatus()[pri:0, instance:tests.api.JenkinsApiContractTests@6293abcc]" started-at="2026-12-30T15:01:49 UTC" name="verifyApiSchemaContractAndNotFoundStatus" description="Verify REST API /api/json schema contract and non-existent job 404 handling" finished-at="2026-12-30T15:01:49 UTC" duration-ms="51" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyApiSchemaContractAndNotFoundStatus -->
       </class> <!-- tests.api.JenkinsApiContractTests -->
       <class name="tests.sanity.AdminAndUserManagementTests">
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-19T11:41:09 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:09 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-30T15:01:26 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:26 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyManageJenkinsAdminSections()[pri:1, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-19T11:41:09 UTC" name="verifyManageJenkinsAdminSections" description="[JEN-ADM-001] Verify Manage Jenkins hub and core admin configuration screens load cleanly" finished-at="2026-12-19T11:41:14 UTC" duration-ms="4888" status="PASS">
+        <test-method signature="verifyManageJenkinsAdminSections()[pri:1, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-30T15:01:26 UTC" name="verifyManageJenkinsAdminSections" description="[JEN-ADM-001] Verify Manage Jenkins hub and core admin configuration screens load cleanly" finished-at="2026-12-30T15:01:31 UTC" duration-ms="4715" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyManageJenkinsAdminSections -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-19T11:41:14 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:14 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-30T15:01:31 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:31 UTC" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyPeopleAndUserProfilePages()[pri:2, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-19T11:41:14 UTC" name="verifyPeopleAndUserProfilePages" description="[JEN-ADM-002] Verify People directory, User Profile, and Security pages for active admin" finished-at="2026-12-19T11:41:16 UTC" duration-ms="1526" status="PASS">
+        <test-method signature="verifyPeopleAndUserProfilePages()[pri:2, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-30T15:01:31 UTC" name="verifyPeopleAndUserProfilePages" description="[JEN-ADM-002] Verify People directory, User Profile, and Security pages for active admin" finished-at="2026-12-30T15:01:32 UTC" duration-ms="1415" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyPeopleAndUserProfilePages -->
-        <test-method signature="verifyDashboardExecutorAndQueueWidgets()[pri:3, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-19T11:41:16 UTC" name="verifyDashboardExecutorAndQueueWidgets" description="[JEN-ADM-003] Verify Dashboard Build Queue and Executor status panels are rendered" finished-at="2026-12-19T11:41:16 UTC" duration-ms="533" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyDashboardExecutorAndQueueWidgets -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-19T11:41:16 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:16 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-30T15:01:32 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:32 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyDashboardExecutorAndQueueWidgets()[pri:3, instance:tests.sanity.AdminAndUserManagementTests@6a01e23]" started-at="2026-12-30T15:01:32 UTC" name="verifyDashboardExecutorAndQueueWidgets" description="[JEN-ADM-003] Verify Dashboard Build Queue and Executor status panels are rendered" finished-at="2026-12-30T15:01:33 UTC" duration-ms="572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDashboardExecutorAndQueueWidgets -->
       </class> <!-- tests.sanity.AdminAndUserManagementTests -->
       <class name="tests.sanity.JenkinsSanityTests">
-        <test-method is-config="true" signature="beforeTest(java.lang.String, org.testng.ITestContext)[pri:0, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-19T11:41:04 UTC" name="beforeTest" finished-at="2026-12-19T11:41:06 UTC" duration-ms="2248" status="PASS">
+        <test-method is-config="true" signature="beforeTest(java.lang.String, org.testng.ITestContext)[pri:0, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-30T15:01:21 UTC" name="beforeTest" finished-at="2026-12-30T15:01:23 UTC" duration-ms="2007" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -809,33 +809,33 @@
             </param>
             <param index="1">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method signature="verifyGlobalSearchFindsDynamicJob()[pri:1, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-19T11:41:06 UTC" name="verifyGlobalSearchFindsDynamicJob" description="[JEN-SAN-001] Verify global search locates a dynamically created job and navigates to its project page" finished-at="2026-12-19T11:41:09 UTC" duration-ms="2836" status="PASS">
+        <test-method signature="verifyGlobalSearchFindsDynamicJob()[pri:1, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-30T15:01:23 UTC" name="verifyGlobalSearchFindsDynamicJob" description="[JEN-SAN-001] Verify global search locates a dynamically created job and navigates to its project page" finished-at="2026-12-30T15:01:26 UTC" duration-ms="2897" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyGlobalSearchFindsDynamicJob -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-19T11:41:06 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:06 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-30T15:01:23 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:23 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="tearDownTest(org.testng.ITestContext)[pri:0, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-19T11:42:20 UTC" name="tearDownTest" finished-at="2026-12-19T11:42:20 UTC" duration-ms="175" status="PASS">
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestContext)[pri:0, instance:tests.sanity.JenkinsSanityTests@13c10b87]" started-at="2026-12-30T15:02:38 UTC" name="tearDownTest" finished-at="2026-12-30T15:02:38 UTC" duration-ms="169" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@46f03d6d]]>
+                <![CDATA[org.testng.TestRunner@6a4859fc]]>
               </value>
             </param>
           </params>
@@ -844,30 +844,30 @@
         </test-method> <!-- tearDownTest -->
       </class> <!-- tests.sanity.JenkinsSanityTests -->
       <class name="tests.security.SecurityAccessTests">
-        <test-method signature="verifyUnauthenticatedPostIsRejected()[pri:1, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-19T11:41:32 UTC" name="verifyUnauthenticatedPostIsRejected" description="Verify unauthenticated POST /createItem requests are rejected with HTTP 403" finished-at="2026-12-19T11:41:32 UTC" duration-ms="17" status="PASS">
+        <test-method signature="verifyUnauthenticatedPostIsRejected()[pri:1, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-30T15:01:49 UTC" name="verifyUnauthenticatedPostIsRejected" description="Verify unauthenticated POST /createItem requests are rejected with HTTP 403" finished-at="2026-12-30T15:01:49 UTC" duration-ms="12" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUnauthenticatedPostIsRejected -->
-        <test-method signature="verifyUnauthenticatedGetIsRejected()[pri:2, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-19T11:41:32 UTC" name="verifyUnauthenticatedGetIsRejected" description="Verify unauthenticated GET /me/api/json user endpoint is rejected with HTTP 403" finished-at="2026-12-19T11:41:32 UTC" duration-ms="8" status="PASS">
+        <test-method signature="verifyUnauthenticatedGetIsRejected()[pri:2, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-30T15:01:49 UTC" name="verifyUnauthenticatedGetIsRejected" description="Verify unauthenticated GET /me/api/json user endpoint is rejected with HTTP 403" finished-at="2026-12-30T15:01:49 UTC" duration-ms="6" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUnauthenticatedGetIsRejected -->
-        <test-method signature="verifyInvalidTokenIsRejectedWithUnauthorized()[pri:3, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-19T11:41:32 UTC" name="verifyInvalidTokenIsRejectedWithUnauthorized" description="Verify invalid API credentials are rejected with HTTP 401 Unauthorized" finished-at="2026-12-19T11:41:32 UTC" duration-ms="80" status="PASS">
+        <test-method signature="verifyInvalidTokenIsRejectedWithUnauthorized()[pri:3, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-30T15:01:49 UTC" name="verifyInvalidTokenIsRejectedWithUnauthorized" description="Verify invalid API credentials are rejected with HTTP 401 Unauthorized" finished-at="2026-12-30T15:01:49 UTC" duration-ms="96" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyInvalidTokenIsRejectedWithUnauthorized -->
-        <test-method signature="verifyXxeExternalEntityDoesNotLeakFiles()[pri:4, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-19T11:41:32 UTC" name="verifyXxeExternalEntityDoesNotLeakFiles" description="Verify XML external entity (XXE) DOCTYPE payloads are blocked or stripped safely" finished-at="2026-12-19T11:41:32 UTC" duration-ms="47" status="PASS">
+        <test-method signature="verifyXxeExternalEntityDoesNotLeakFiles()[pri:4, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-30T15:01:49 UTC" name="verifyXxeExternalEntityDoesNotLeakFiles" description="Verify XML external entity (XXE) DOCTYPE payloads are blocked or stripped safely" finished-at="2026-12-30T15:01:49 UTC" duration-ms="37" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyXxeExternalEntityDoesNotLeakFiles -->
-        <test-method signature="verifyMalformedXmlPayloadIsRejectedCleanly()[pri:5, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-19T11:41:32 UTC" name="verifyMalformedXmlPayloadIsRejectedCleanly" description="Verify malformed XML configuration payloads are rejected without persisting a job" finished-at="2026-12-19T11:41:32 UTC" duration-ms="76" status="PASS">
+        <test-method signature="verifyMalformedXmlPayloadIsRejectedCleanly()[pri:5, instance:tests.security.SecurityAccessTests@7995092a]" started-at="2026-12-30T15:01:49 UTC" name="verifyMalformedXmlPayloadIsRejectedCleanly" description="Verify malformed XML configuration payloads are rejected without persisting a job" finished-at="2026-12-30T15:01:49 UTC" duration-ms="44" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyMalformedXmlPayloadIsRejectedCleanly -->
       </class> <!-- tests.security.SecurityAccessTests -->
     </test> <!-- Sanity - Search, Admin, Accessibility, API Contract and Validation -->
   </suite> <!-- SanitySuite -->
-  <suite started-at="2026-12-19T11:42:20 UTC" name="RegressionSuite" finished-at="2026-12-19T11:43:12 UTC" duration-ms="52614">
+  <suite started-at="2026-12-30T15:02:38 UTC" name="RegressionSuite" finished-at="2026-12-30T15:03:29 UTC" duration-ms="50788">
     <groups>
       <group name="negative">
         <method signature="ConcurrencyAndSessionTests.verifyConcurrentDeleteDuringConfigurationEdit()[pri:3, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" name="verifyConcurrentDeleteDuringConfigurationEdit" class="tests.negative.ConcurrencyAndSessionTests"/>
@@ -889,64 +889,64 @@
         <method signature="JobLifecycleTests.verifyFreestyleJobLifecycle(org.json.simple.JSONObject)[pri:1, instance:tests.regression.JobLifecycleTests@38c5cc4c]" name="verifyFreestyleJobLifecycle" class="tests.regression.JobLifecycleTests"/>
       </group> <!-- regression -->
     </groups>
-    <test started-at="2026-12-19T11:42:20 UTC" name="Regression - Job Lifecycle, Item Types, Live Builds, CI Provisioning and Concurrency" finished-at="2026-12-19T11:43:12 UTC" duration-ms="52614">
+    <test started-at="2026-12-30T15:02:38 UTC" name="Regression - Job Lifecycle, Item Types, Live Builds, CI Provisioning and Concurrency" finished-at="2026-12-30T15:03:29 UTC" duration-ms="50788">
       <class name="tests.regression.BuildExecutionTests">
-        <test-method signature="verifyBuildTriggerAndConsoleSuccess()[pri:1, instance:tests.regression.BuildExecutionTests@78e94dcf]" started-at="2026-12-19T11:42:38 UTC" name="verifyBuildTriggerAndConsoleSuccess" description="[JEN-BLD-001] Trigger Freestyle build from Dashboard and verify live console output succeeds" finished-at="2026-12-19T11:42:43 UTC" duration-ms="4623" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.BuildExecutionTests@78e94dcf]" started-at="2026-12-30T15:02:57 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:57 UTC" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyBuildTriggerAndConsoleSuccess()[pri:1, instance:tests.regression.BuildExecutionTests@78e94dcf]" started-at="2026-12-30T15:02:57 UTC" name="verifyBuildTriggerAndConsoleSuccess" description="[JEN-BLD-001] Trigger Freestyle build from Dashboard and verify live console output succeeds" finished-at="2026-12-30T15:03:02 UTC" duration-ms="4792" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyBuildTriggerAndConsoleSuccess -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.BuildExecutionTests@78e94dcf]" started-at="2026-12-19T11:42:38 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:38 UTC" duration-ms="0" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
       </class> <!-- tests.regression.BuildExecutionTests -->
       <class name="tests.regression.JobConfigurationVariationsTests">
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-19T11:42:49 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:49 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-30T15:03:08 UTC" name="beforeMethod" finished-at="2026-12-30T15:03:08 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyParameterizedJobConfigurationAndExecution()[pri:1, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-19T11:42:49 UTC" name="verifyParameterizedJobConfigurationAndExecution" description="[JEN-VAR-001] Provision Parameterized Freestyle job, verify Build with Parameters, and run build" finished-at="2026-12-19T11:43:02 UTC" duration-ms="13736" status="PASS">
+        <test-method signature="verifyParameterizedJobConfigurationAndExecution()[pri:1, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-30T15:03:08 UTC" name="verifyParameterizedJobConfigurationAndExecution" description="[JEN-VAR-001] Provision Parameterized Freestyle job, verify Build with Parameters, and run build" finished-at="2026-12-30T15:03:19 UTC" duration-ms="11054" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyParameterizedJobConfigurationAndExecution -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-19T11:43:02 UTC" name="beforeMethod" finished-at="2026-12-19T11:43:02 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-30T15:03:19 UTC" name="beforeMethod" finished-at="2026-12-30T15:03:19 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyScheduledCronJobConfiguration()[pri:2, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-19T11:43:02 UTC" name="verifyScheduledCronJobConfiguration" description="[JEN-VAR-002] Provision Cron-scheduled Freestyle job and verify persistence" finished-at="2026-12-19T11:43:05 UTC" duration-ms="2575" status="PASS">
+        <test-method signature="verifyScheduledCronJobConfiguration()[pri:2, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-30T15:03:19 UTC" name="verifyScheduledCronJobConfiguration" description="[JEN-VAR-002] Provision Cron-scheduled Freestyle job and verify persistence" finished-at="2026-12-30T15:03:21 UTC" duration-ms="2534" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyScheduledCronJobConfiguration -->
-        <test-method signature="verifyProjectDisableAndEnableLifecycle()[pri:3, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-19T11:43:05 UTC" name="verifyProjectDisableAndEnableLifecycle" description="[JEN-VAR-003] Verify Project Disable and Re-Enable toggle workflow and warning banner" finished-at="2026-12-19T11:43:09 UTC" duration-ms="4487" status="PASS">
+        <test-method signature="verifyProjectDisableAndEnableLifecycle()[pri:3, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-30T15:03:21 UTC" name="verifyProjectDisableAndEnableLifecycle" description="[JEN-VAR-003] Verify Project Disable and Re-Enable toggle workflow and warning banner" finished-at="2026-12-30T15:03:26 UTC" duration-ms="4584" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyProjectDisableAndEnableLifecycle -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-19T11:43:05 UTC" name="beforeMethod" finished-at="2026-12-19T11:43:05 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobConfigurationVariationsTests@358ee631]" started-at="2026-12-30T15:03:21 UTC" name="beforeMethod" finished-at="2026-12-30T15:03:21 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
@@ -955,7 +955,7 @@
         </test-method> <!-- beforeMethod -->
       </class> <!-- tests.regression.JobConfigurationVariationsTests -->
       <class name="tests.regression.JobLifecycleTests">
-        <test-method is-config="true" signature="beforeTest(java.lang.String, org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:42:20 UTC" name="beforeTest" finished-at="2026-12-19T11:42:22 UTC" duration-ms="1780" status="PASS">
+        <test-method is-config="true" signature="beforeTest(java.lang.String, org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:02:38 UTC" name="beforeTest" finished-at="2026-12-30T15:02:40 UTC" duration-ms="1732" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -964,25 +964,25 @@
             </param>
             <param index="1">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:42:22 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:22 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:02:40 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:40 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyFreestyleJobLifecycle(org.json.simple.JSONObject)[pri:1, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:42:22 UTC" name="verifyFreestyleJobLifecycle" description="[JEN-REG-001] Data-driven E2E Freestyle job creation, verification, and deletion" data-provider="jenkinsJobData" finished-at="2026-12-19T11:42:25 UTC" duration-ms="2992" status="PASS">
+        <test-method signature="verifyFreestyleJobLifecycle(org.json.simple.JSONObject)[pri:1, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:02:40 UTC" name="verifyFreestyleJobLifecycle" description="[JEN-REG-001] Data-driven E2E Freestyle job creation, verification, and deletion" data-provider="jenkinsJobData" finished-at="2026-12-30T15:02:43 UTC" duration-ms="3125" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -993,18 +993,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyFreestyleJobLifecycle -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:42:25 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:25 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:02:43 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:43 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyFreestyleJobLifecycle(org.json.simple.JSONObject)[pri:1, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:42:25 UTC" name="verifyFreestyleJobLifecycle" description="[JEN-REG-001] Data-driven E2E Freestyle job creation, verification, and deletion" data-provider="jenkinsJobData" finished-at="2026-12-19T11:42:27 UTC" duration-ms="2803" status="PASS">
+        <test-method signature="verifyFreestyleJobLifecycle(org.json.simple.JSONObject)[pri:1, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:02:43 UTC" name="verifyFreestyleJobLifecycle" description="[JEN-REG-001] Data-driven E2E Freestyle job creation, verification, and deletion" data-provider="jenkinsJobData" finished-at="2026-12-30T15:02:46 UTC" duration-ms="2851" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -1015,7 +1015,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyFreestyleJobLifecycle -->
-        <test-method signature="verifyFreestyleJobLifecycle(org.json.simple.JSONObject)[pri:1, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:42:27 UTC" name="verifyFreestyleJobLifecycle" description="[JEN-REG-001] Data-driven E2E Freestyle job creation, verification, and deletion" data-provider="jenkinsJobData" finished-at="2026-12-19T11:42:30 UTC" duration-ms="2874" status="PASS">
+        <test-method signature="verifyFreestyleJobLifecycle(org.json.simple.JSONObject)[pri:1, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:02:46 UTC" name="verifyFreestyleJobLifecycle" description="[JEN-REG-001] Data-driven E2E Freestyle job creation, verification, and deletion" data-provider="jenkinsJobData" finished-at="2026-12-30T15:02:49 UTC" duration-ms="2903" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -1026,22 +1026,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyFreestyleJobLifecycle -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:42:27 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:27 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:02:46 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:46 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="tearDownTest(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-19T11:43:12 UTC" name="tearDownTest" finished-at="2026-12-19T11:43:12 UTC" duration-ms="164" status="PASS">
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestContext)[pri:0, instance:tests.regression.JobLifecycleTests@38c5cc4c]" started-at="2026-12-30T15:03:29 UTC" name="tearDownTest" finished-at="2026-12-30T15:03:29 UTC" duration-ms="165" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
@@ -1050,18 +1050,18 @@
         </test-method> <!-- tearDownTest -->
       </class> <!-- tests.regression.JobLifecycleTests -->
       <class name="tests.regression.CiJobProvisioningTests">
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.CiJobProvisioningTests@233fe9b6]" started-at="2026-12-19T11:42:43 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:43 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.CiJobProvisioningTests@233fe9b6]" started-at="2026-12-30T15:03:02 UTC" name="beforeMethod" finished-at="2026-12-30T15:03:02 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyFullCiBuildJobProvisioning(org.json.simple.JSONObject)[pri:2, instance:tests.regression.CiJobProvisioningTests@233fe9b6]" started-at="2026-12-19T11:42:43 UTC" name="verifyFullCiBuildJobProvisioning" description="[JEN-REG-002] Provision full CI Freestyle job variations (Git SCM, Poll SCM, Maven, Artifacts) and clean up" data-provider="ciJobData" finished-at="2026-12-19T11:42:49 UTC" duration-ms="5572" status="PASS">
+        <test-method signature="verifyFullCiBuildJobProvisioning(org.json.simple.JSONObject)[pri:2, instance:tests.regression.CiJobProvisioningTests@233fe9b6]" started-at="2026-12-30T15:03:02 UTC" name="verifyFullCiBuildJobProvisioning" description="[JEN-REG-002] Provision full CI Freestyle job variations (Git SCM, Poll SCM, Maven, Artifacts) and clean up" data-provider="ciJobData" finished-at="2026-12-30T15:03:08 UTC" duration-ms="5799" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -1074,115 +1074,115 @@
         </test-method> <!-- verifyFullCiBuildJobProvisioning -->
       </class> <!-- tests.regression.CiJobProvisioningTests -->
       <class name="tests.negative.ConcurrencyAndSessionTests">
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-19T11:43:09 UTC" name="beforeMethod" finished-at="2026-12-19T11:43:09 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-30T15:03:26 UTC" name="beforeMethod" finished-at="2026-12-30T15:03:26 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyConcurrentDeleteDuringConfigurationEdit()[pri:3, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-19T11:43:09 UTC" name="verifyConcurrentDeleteDuringConfigurationEdit" description="[JEN-CON-001] Concurrency: deleting a job via API while its configuration form is open in UI returns clean 404" finished-at="2026-12-19T11:43:11 UTC" duration-ms="1138" status="PASS">
+        <test-method signature="verifyConcurrentDeleteDuringConfigurationEdit()[pri:3, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-30T15:03:26 UTC" name="verifyConcurrentDeleteDuringConfigurationEdit" description="[JEN-CON-001] Concurrency: deleting a job via API while its configuration form is open in UI returns clean 404" finished-at="2026-12-30T15:03:27 UTC" duration-ms="1095" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyConcurrentDeleteDuringConfigurationEdit -->
-        <test-method signature="verifyDuplicateCreateRequestIdempotency()[pri:4, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-19T11:43:11 UTC" name="verifyDuplicateCreateRequestIdempotency" description="[JEN-CON-002] Idempotency: back-to-back duplicate API create requests reject the second call with HTTP 400" finished-at="2026-12-19T11:43:11 UTC" duration-ms="31" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-30T15:03:27 UTC" name="beforeMethod" finished-at="2026-12-30T15:03:27 UTC" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyDuplicateCreateRequestIdempotency()[pri:4, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-30T15:03:27 UTC" name="verifyDuplicateCreateRequestIdempotency" description="[JEN-CON-002] Idempotency: back-to-back duplicate API create requests reject the second call with HTTP 400" finished-at="2026-12-30T15:03:27 UTC" duration-ms="21" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDuplicateCreateRequestIdempotency -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-19T11:43:11 UTC" name="beforeMethod" finished-at="2026-12-19T11:43:11 UTC" duration-ms="0" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-19T11:43:11 UTC" name="beforeMethod" finished-at="2026-12-19T11:43:11 UTC" duration-ms="0" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifySessionCookieExpiryRedirectsToLogin()[pri:5, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-19T11:43:11 UTC" name="verifySessionCookieExpiryRedirectsToLogin" description="[JEN-CON-003] Session management: clearing active session cookies mid-session redirects to login" finished-at="2026-12-19T11:43:12 UTC" duration-ms="1748" status="PASS">
+        <test-method signature="verifySessionCookieExpiryRedirectsToLogin()[pri:5, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-30T15:03:27 UTC" name="verifySessionCookieExpiryRedirectsToLogin" description="[JEN-CON-003] Session management: clearing active session cookies mid-session redirects to login" finished-at="2026-12-30T15:03:29 UTC" duration-ms="1909" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifySessionCookieExpiryRedirectsToLogin -->
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.negative.ConcurrencyAndSessionTests@ec756bd]" started-at="2026-12-30T15:03:27 UTC" name="beforeMethod" finished-at="2026-12-30T15:03:27 UTC" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
       </class> <!-- tests.negative.ConcurrencyAndSessionTests -->
       <class name="tests.regression.ItemTypesAndCopyTests">
-        <test-method signature="verifyPipelineProjectCreation()[pri:1, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-19T11:42:30 UTC" name="verifyPipelineProjectCreation" description="[JEN-ITM-001] Create and verify a Declarative Pipeline project via New Item" finished-at="2026-12-19T11:42:33 UTC" duration-ms="2293" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-30T15:02:49 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:49 UTC" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="verifyPipelineProjectCreation()[pri:1, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-30T15:02:49 UTC" name="verifyPipelineProjectCreation" description="[JEN-ITM-001] Create and verify a Declarative Pipeline project via New Item" finished-at="2026-12-30T15:02:51 UTC" duration-ms="2159" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyPipelineProjectCreation -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-19T11:42:30 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:30 UTC" duration-ms="0" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyFolderCreation()[pri:2, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-19T11:42:33 UTC" name="verifyFolderCreation" description="[JEN-ITM-002] Create and verify an organizational Folder via New Item" finished-at="2026-12-19T11:42:35 UTC" duration-ms="2327" status="PASS">
+        <test-method signature="verifyFolderCreation()[pri:2, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-30T15:02:51 UTC" name="verifyFolderCreation" description="[JEN-ITM-002] Create and verify an organizational Folder via New Item" finished-at="2026-12-30T15:02:53 UTC" duration-ms="2503" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyFolderCreation -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-19T11:42:33 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:33 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-30T15:02:51 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:51 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-19T11:42:35 UTC" name="beforeMethod" finished-at="2026-12-19T11:42:35 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-30T15:02:53 UTC" name="beforeMethod" finished-at="2026-12-30T15:02:53 UTC" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@13c02cec]]>
+                <![CDATA[org.testng.TestRunner@6d49bd08]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyCopyFromExistingItem()[pri:3, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-19T11:42:35 UTC" name="verifyCopyFromExistingItem" description="[JEN-ITM-003] Clone an existing Freestyle job using Copy From" finished-at="2026-12-19T11:42:38 UTC" duration-ms="3458" status="PASS">
+        <test-method signature="verifyCopyFromExistingItem()[pri:3, instance:tests.regression.ItemTypesAndCopyTests@37918c79]" started-at="2026-12-30T15:02:53 UTC" name="verifyCopyFromExistingItem" description="[JEN-ITM-003] Clone an existing Freestyle job using Copy From" finished-at="2026-12-30T15:02:57 UTC" duration-ms="3542" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyCopyFromExistingItem -->
       </class> <!-- tests.regression.ItemTypesAndCopyTests -->
     </test> <!-- Regression - Job Lifecycle, Item Types, Live Builds, CI Provisioning and Concurrency -->
   </suite> <!-- RegressionSuite -->
-  <suite started-at="2026-12-19T11:43:13 UTC" name="Master Full E2E Execution Pyramid" finished-at="2026-12-19T11:43:13 UTC" duration-ms="0">
+  <suite started-at="2026-12-30T15:03:29 UTC" name="Master Full E2E Execution Pyramid" finished-at="2026-12-30T15:03:29 UTC" duration-ms="0">
     <groups>
     </groups>
   </suite> <!-- Master Full E2E Execution Pyramid -->
-  <suite started-at="2026-12-19T11:40:58 UTC" name="SmokeSuite" finished-at="2026-12-19T11:41:04 UTC" duration-ms="6191">
+  <suite started-at="2026-12-30T15:01:14 UTC" name="SmokeSuite" finished-at="2026-12-30T15:01:21 UTC" duration-ms="6883">
     <groups>
       <group name="smoke">
         <method signature="JenkinsSmokeTests.verifyApiReadinessAndAuthentication()[pri:1, instance:tests.smoke.JenkinsSmokeTests@5af97850]" name="verifyApiReadinessAndAuthentication" class="tests.smoke.JenkinsSmokeTests"/>
         <method signature="JenkinsSmokeTests.verifyDashboardAndPrimaryNavigation()[pri:2, instance:tests.smoke.JenkinsSmokeTests@5af97850]" name="verifyDashboardAndPrimaryNavigation" class="tests.smoke.JenkinsSmokeTests"/>
       </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-12-19T11:40:58 UTC" name="Smoke - API and Dashboard Readiness" finished-at="2026-12-19T11:41:04 UTC" duration-ms="6191">
+    <test started-at="2026-12-30T15:01:14 UTC" name="Smoke - API and Dashboard Readiness" finished-at="2026-12-30T15:01:21 UTC" duration-ms="6883">
       <class name="tests.smoke.JenkinsSmokeTests">
-        <test-method is-config="true" signature="beforeTest(java.lang.String, org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-19T11:40:58 UTC" name="beforeTest" finished-at="2026-12-19T11:41:03 UTC" duration-ms="4785" status="PASS">
+        <test-method is-config="true" signature="beforeTest(java.lang.String, org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-30T15:01:14 UTC" name="beforeTest" finished-at="2026-12-30T15:01:20 UTC" duration-ms="5351" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -1191,48 +1191,48 @@
             </param>
             <param index="1">
               <value>
-                <![CDATA[org.testng.TestRunner@4fdf83bb]]>
+                <![CDATA[org.testng.TestRunner@19e86461]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-19T11:41:03 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:03 UTC" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-30T15:01:20 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:20 UTC" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@4fdf83bb]]>
+                <![CDATA[org.testng.TestRunner@19e86461]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyApiReadinessAndAuthentication()[pri:1, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-19T11:41:03 UTC" name="verifyApiReadinessAndAuthentication" description="[JEN-SMK-001] Verify authenticated Jenkins REST API health and JSON endpoint readiness" finished-at="2026-12-19T11:41:03 UTC" duration-ms="93" status="PASS">
+        <test-method signature="verifyApiReadinessAndAuthentication()[pri:1, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-30T15:01:20 UTC" name="verifyApiReadinessAndAuthentication" description="[JEN-SMK-001] Verify authenticated Jenkins REST API health and JSON endpoint readiness" finished-at="2026-12-30T15:01:20 UTC" duration-ms="78" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyApiReadinessAndAuthentication -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-19T11:41:03 UTC" name="beforeMethod" finished-at="2026-12-19T11:41:03 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-30T15:01:20 UTC" name="beforeMethod" finished-at="2026-12-30T15:01:20 UTC" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@4fdf83bb]]>
+                <![CDATA[org.testng.TestRunner@19e86461]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyDashboardAndPrimaryNavigation()[pri:2, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-19T11:41:03 UTC" name="verifyDashboardAndPrimaryNavigation" description="[JEN-SMK-002] Verify authenticated Jenkins dashboard loads with core navigation" finished-at="2026-12-19T11:41:04 UTC" duration-ms="903" status="PASS">
+        <test-method signature="verifyDashboardAndPrimaryNavigation()[pri:2, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-30T15:01:20 UTC" name="verifyDashboardAndPrimaryNavigation" description="[JEN-SMK-002] Verify authenticated Jenkins dashboard loads with core navigation" finished-at="2026-12-30T15:01:21 UTC" duration-ms="1039" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyDashboardAndPrimaryNavigation -->
-        <test-method is-config="true" signature="tearDownTest(org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-19T11:41:04 UTC" name="tearDownTest" finished-at="2026-12-19T11:41:04 UTC" duration-ms="391" status="PASS">
+        <test-method is-config="true" signature="tearDownTest(org.testng.ITestContext)[pri:0, instance:tests.smoke.JenkinsSmokeTests@5af97850]" started-at="2026-12-30T15:01:21 UTC" name="tearDownTest" finished-at="2026-12-30T15:01:21 UTC" duration-ms="387" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@4fdf83bb]]>
+                <![CDATA[org.testng.TestRunner@19e86461]]>
               </value>
             </param>
           </params>
